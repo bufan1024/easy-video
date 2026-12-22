@@ -81,7 +81,7 @@ pnpm dev:desktop
 ### 访问地址
 
 - 后端 API: http://localhost:3001
-- 前端开发服务器: http://localhost:3000
+- 前端开发服务器: http://localhost:5173
 
 ## 使用流程
 
@@ -140,10 +140,10 @@ ollama serve
 
 ```bash
 # macOS
-pnpm package:mac
+pnpm --filter @easy-video/desktop package:mac
 
 # Windows
-pnpm package:win
+pnpm --filter @easy-video/desktop package:win
 ```
 
 打包产物位于 `packages/desktop/release/` 目录。
